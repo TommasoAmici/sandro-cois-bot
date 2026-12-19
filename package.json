@@ -6,9 +6,9 @@
     "test": "bun test --watch",
     "test:ci": "bun test",
     "format": "bun fmt",
-    "lint": "biome check --write .",
-    "lint:unsafe": "biome check --write --unsafe .",
-    "lint:check": "biome ci ."
+    "lint": "bun lint --no-script --fix",
+    "lint:unsafe": "bun lint --no-script --fix-dangerously",
+    "lint:check": "bun lint --no-script"
   },
   "dependencies": {
     "@grammyjs/runner": "2.0.3",
@@ -22,8 +22,7 @@
     "pokedex": "1.1.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.2",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.5.0",
     "@types/diacritics": "1.3.3"
   }
 }

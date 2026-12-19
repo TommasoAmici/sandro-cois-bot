@@ -99,7 +99,7 @@ async function saveStickerCallback(ctx: CallbackQueryContext<Context>) {
     emoji_list: [randomEmoji()],
   };
 
-  let success = false;
+  let success: boolean;
   try {
     await ctx.api.getStickerSet(stickerSetName);
     // sticker set exists, so we can add the sticker to it
@@ -159,7 +159,7 @@ async function stickerifyCommand(ctx: Context) {
     const fileBlob = await fileRes.blob();
 
     const stickerify = new Stickerify(fileBlob);
-    let stickers: string[] = [];
+    let stickers: string[];
     try {
       stickers = await stickerify.stickers();
     } catch (_error) {

@@ -3,3 +3,9 @@ renovate.json
 rome.json
 .github/
 .vscode/
+.git
+node_modules
+data
+.env
+.env.*
+*.sqlite
